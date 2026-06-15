@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>TruckersFM Player</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #0b1220;
+        color: white;
+    }
+
+    /* Top bar */
+    .navbar {
+        background: #111a2e;
+        padding: 15px 25px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 2px solid #1f2a44;
+    }
+
+    .logo {
+        font-weight: bold;
+        font-size: 20px;
+        color: #ffcc00;
+        letter-spacing: 1px;
+    }
+
+    .live {
+        background: red;
+        padding: 5px 10px;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: bold;
+        animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+        0% { opacity: 1; }
+        50% { opacity: 0.5; }
+        100% { opacity: 1; }
+    }
+
+    /* Main card */
+    .container {
+        max-width: 700px;
+        margin: 60px auto;
+        background: #111a2e;
+        border-radius: 15px;
+        padding: 30px;
+        text-align: center;
+        box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+
+    .title {
+        font-size: 28px;
+        margin-bottom: 10px;
+        color: #ffffff;
+    }
+
+    .subtitle {
+        color: #9aa4b2;
+        margin-bottom: 25px;
+    }
+
+    audio {
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    .btn {
+        margin-top: 20px;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 8px;
+        background: #ffcc00;
+        color: black;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    .btn:hover {
+        background: #e6b800;
+        transform: scale(1.05);
+    }
+
+    .info {
+        margin-top: 25px;
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+    }
+
+    .box {
+        background: #0b1220;
+        padding: 15px;
+        border-radius: 10px;
+        width: 150px;
+        margin: 10px;
+    }
+
+    .box h3 {
+        margin: 0;
+        font-size: 14px;
+        color: #9aa4b2;
+    }
+
+    .box p {
+        margin: 5px 0 0;
+        font-size: 16px;
+        font-weight: bold;
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="logo">TRUCKERSFM PLAYER</div>
+    <div class="live">🔴 LIVE</div>
+</div>
+
+<div class="container">
+
+    <div class="title">🎧 TruckersFM Live Radio</div>
+    <div class="subtitle">The home of Truck Simulator radio entertainment</div>
+
+    <audio id="radio" controls>
+        <source src="https://stream.truckers.fm/" type="audio/mpeg">
+    </audio>
+
+    <br>
+
+    <button class="btn" onclick="document.getElementById('radio').play()">
+        ▶ Play Live Stream
+    </button>
+
+    <div class="info">
+        <div class="box">
+            <h3>Status</h3>
+            <p>LIVE</p>
+        </div>
+
+        <div class="box">
+            <h3>Stream</h3>
+            <p>High Quality</p>
+        </div>
+
+        <div class="box">
+            <h3>Community</h3>
+            <p>ETS2 / ATS</p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
